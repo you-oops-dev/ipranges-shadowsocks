@@ -73,6 +73,7 @@
 (?:^|\.)e2c69\.gcp\.gvt2\.com$
 (?:^|\.)e2c6\.gcp\.gvt2\.com$
 (?:^|\.)e2c70\.gcp\.gvt2\.com$
+(?:^|\.)e2c71\.gcp\.gvt2\.com$
 (?:^|\.)e2c72\.gcp\.gvt2\.com$
 (?:^|\.)e2c73\.gcp\.gvt2\.com$
 (?:^|\.)e2c74\.gcp\.gvt2\.com$
@@ -84,6 +85,7 @@
 (?:^|\.)e2c7\.gcp\.gvt2\.com$
 (?:^|\.)e2c80\.gcp\.gvt2\.com$
 (?:^|\.)e2c81\.gcp\.gvt2\.com$
+(?:^|\.)e2c82\.gcp\.gvt2\.com$
 (?:^|\.)e2c83\.gcp\.gvt2\.com$
 (?:^|\.)e2c84\.gcp\.gvt2\.com$
 (?:^|\.)e2c85\.gcp\.gvt2\.com$
@@ -383,6 +385,7 @@
 (?:^|\.)rr1\.sn-g5njvh-n8vl\.gvt1\.com$
 (?:^|\.)rr1---sn-gjo-w43l\.gvt1\.com$
 (?:^|\.)rr1---sn-gjo-w43s\.gvt1\.com$
+(?:^|\.)rr1---sn-gjo-w43z\.gvt1\.com$
 (?:^|\.)rr1---sn-gvnuxaxjvh-c356\.gvt1\.com$
 (?:^|\.)rr1---sn-gvnuxaxjvh-c35d\.gvt1\.com$
 (?:^|\.)rr1---sn-gvnuxaxjvh-c35s\.gvt1\.com$
@@ -500,7 +503,9 @@
 (?:^|\.)rr2---sn-aj5goc-5x\.gvt1\.com$
 (?:^|\.)rr2---sn-ajab55-5g\.gvt1\.com$
 (?:^|\.)rr2---sn-ajf5f5-53\.gvt1\.com$
+(?:^|\.)rr2---sn-gjo-w43l\.gvt1\.com$
 (?:^|\.)rr2---sn-gjo-w43s\.gvt1\.com$
+(?:^|\.)rr2---sn-gjo-w43z\.gvt1\.com$
 (?:^|\.)rr2---sn-gvnuxaxjvh-c356\.gvt1\.com$
 (?:^|\.)rr2---sn-gvnuxaxjvh-c35d\.gvt1\.com$
 (?:^|\.)rr2---sn-gvnuxaxjvh-c35s\.gvt1\.com$
