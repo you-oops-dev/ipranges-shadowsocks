@@ -655,7 +655,6 @@
 (?:^|\.)dev-web\.whatsapp\.com$
 (?:^|\.)dev\.cloud\.fb\.com$
 (?:^|\.)dev\.messenger\.com$
-(?:^|\.)dev\.meta\.ai$
 (?:^|\.)dev\.us-west-2\.vdi\.fb\.com$
 (?:^|\.)dev\.vcr\.fb\.com$
 (?:^|\.)dev2\.b-legacy\.my-od-5\.whatsapp\.com$
@@ -1424,7 +1423,6 @@
 (?:^|\.)messenger\.fb\.com$
 (?:^|\.)messengernews\.fb\.com$
 (?:^|\.)messengerplatform\.fb\.com$
-(?:^|\.)meta\.ai$
 (?:^|\.)meta\.com$
 (?:^|\.)meta\.com\.br$
 (?:^|\.)meta\.com\.vn$

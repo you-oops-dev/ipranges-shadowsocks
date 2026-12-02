@@ -32,6 +32,7 @@
 (?:^|\.)e2c28\.gcp\.gvt2\.com$
 (?:^|\.)e2c29\.gcp\.gvt2\.com$
 (?:^|\.)e2c2\.gcp\.gvt2\.com$
+(?:^|\.)e2c30\.gcp\.gvt2\.com$
 (?:^|\.)e2c31\.gcp\.gvt2\.com$
 (?:^|\.)e2c32\.gcp\.gvt2\.com$
 (?:^|\.)e2c33\.gcp\.gvt2\.com$
@@ -92,7 +93,9 @@
 (?:^|\.)e2c87\.gcp\.gvt2\.com$
 (?:^|\.)e2c8\.gcp\.gvt2\.com$
 (?:^|\.)e2c9\.gcp\.gvt2\.com$
+(?:^|\.)e2cs06\.gcp\.gvt2\.com$
 (?:^|\.)e2cs25\.gcp\.gvt2\.com$
+(?:^|\.)e2cs45\.gcp\.gvt2\.com$
 (?:^|\.)e2cs51\.gcp\.gvt2\.com$
 (?:^|\.)edgedl\.me\.gvt1\.com$
 (?:^|\.)es\.youtube\.wikia\.com$
@@ -731,6 +734,7 @@
 (?:^|\.)rr4---sn-5ua5ouuxaxj-hn9l\.gvt1\.com$
 (?:^|\.)rr4---sn-a5m7lnly\.gvt1\.com$
 (?:^|\.)rr4---sn-ab5l6ndy\.gvt1\.com$
+(?:^|\.)rr4---sn-ab5sznly\.gvt1\.com$
 (?:^|\.)rr4---sn-aigzrnz7\.gvt1\.com$
 (?:^|\.)rr4---sn-aj4g55-52\.gvt1\.com$
 (?:^|\.)rr4---sn-aj5go5-53\.gvt1\.com$
