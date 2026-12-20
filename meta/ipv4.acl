@@ -655,7 +655,6 @@
 (?:^|\.)dev-web\.whatsapp\.com$
 (?:^|\.)dev\.cloud\.fb\.com$
 (?:^|\.)dev\.messenger\.com$
-(?:^|\.)dev\.meta\.ai$
 (?:^|\.)dev\.us-west-2\.vdi\.fb\.com$
 (?:^|\.)dev\.vcr\.fb\.com$
 (?:^|\.)dev2\.b-legacy\.my-od-5\.whatsapp\.com$
@@ -960,7 +959,6 @@
 (?:^|\.)hairshop\.whatsapp\.com$
 (?:^|\.)happs\.fbsbx\.com$
 (?:^|\.)hardquestions\.fb\.com$
-(?:^|\.)hatch-api\.meta\.ai$
 (?:^|\.)hbx5\.devices\.resinstaging\.io$
 (?:^|\.)headless\.apps\.fbsbx\.com$
 (?:^|\.)heay\.apps\.fbsbx\.com$
@@ -2123,7 +2121,6 @@
 (?:^|\.)wwwtesting\.m\.facebook\.com---------------returnnow-info\.drivethruvideos\.com$
 (?:^|\.)wwwv5intern\.m\.facebook\.com---------------returnnow-info\.drivethruvideos\.com$
 (?:^|\.)wwww\.fb\.com$
-(?:^|\.)x-marketing\.fbthirdpartypixel\.com$
 (?:^|\.)x22lookaside\.fbsbx\.com$
 (?:^|\.)x55c\.devices\.resinstaging\.io$
 (?:^|\.)xevq\.devices\.resinstaging\.io$
