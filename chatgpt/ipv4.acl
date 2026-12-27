@@ -1,5 +1,41 @@
 [bypass_all]
 [proxy_list]
+(?:^|\.)<h1>Error$
+(?:^|\.)503$
+(?:^|\.)Backend\.max_conn$
+(?:^|\.)reached</h1>$
+(?:^|\.)<h3>Error$
+(?:^|\.)54113</h3>$
+(?:^|\.)<hr>$
+(?:^|\.)<p>Backend\.max_conn$
+(?:^|\.)reached</p>$
+(?:^|\.)<p>Details:$
+(?:^|\.)cache-bur-kbur8200157-BUR$
+(?:^|\.)1798376663$
+(?:^|\.)55149035</p>$
+(?:^|\.)<p>Varnish$
+(?:^|\.)cache$
+(?:^|\.)server</p>$
+(?:^|\.)<title>503$
+(?:^|\.)Backend\.max_conn$
+(?:^|\.)reached</title>$
+(?:^|\.)</body>$
+(?:^|\.)</head>$
+(?:^|\.)<body>$
+(?:^|\.)<head>$
+(?:^|\.)"http://www\.w3\.org/TR/xhtml1/DTD/xhtml1-strict\.dtd">$
+(?:^|\.)<!DOCTYPE$
+(?:^|\.)html$
+(?:^|\.)PUBLIC$
+(?:^|\.)"-//W3C//DTD$
+(?:^|\.)XHTML$
+(?:^|\.)1\.0$
+(?:^|\.)Strict//EN"$
+(?:^|\.)</html>$
+(?:^|\.)<?xml$
+(?:^|\.)version="1\.0"$
+(?:^|\.)encoding="utf-8"?>$
+(?:^|\.)<html>$
 (?:^|\.)ab\.chatgpt\.com$
 (?:^|\.)aigc-chatgpt\.com$
 (?:^|\.)amb-staging\.chatgpt\.com$
@@ -192,6 +228,21 @@
 (?:^|\.)chatwithchatgpt\.com$
 (?:^|\.)openai\.chat\.com$
 (?:^|\.)xiucai\.oai\.de$
+
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <h3>Error 54113</h3>
+    <hr>
+    <p>Backend.max_conn reached</p>
+    <p>Varnish cache server</p>
+    <title>503 Backend.max_conn reached</title>
+  </body>
+  </head>
+  <body>
+  <head>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+</html>
+<?xml version="1.0" encoding="utf-8"?>
+<html>
 3.167.112.115
 3.167.112.40
 3.167.112.73
