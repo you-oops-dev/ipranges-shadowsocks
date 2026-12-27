@@ -14,21 +14,6 @@
 (?:^|\.)production-copilot-host-westus\.webpubsub\.azure\.com$
 (?:^|\.)production-copilot-host-westus3\.webpubsub\.azure\.com$
 (?:^|\.)production-copilot-host\.webpubsub\.azure\.com$
-
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <h3>Error 54113</h3>
-    <hr>
-    <p>Backend.max_conn reached</p>
-    <p>Varnish cache server</p>
-    <title>503 Backend.max_conn reached</title>
-  </body>
-  </head>
-  <body>
-  <head>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-</html>
-<?xml version="1.0" encoding="utf-8"?>
-<html>
 3.218.4.48
 4.147.140.77
 4.147.189.192/28

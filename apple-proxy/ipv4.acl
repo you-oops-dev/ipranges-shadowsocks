@@ -1,20 +1,5 @@
 [bypass_all]
 [proxy_list]
-
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <h3>Error 54113</h3>
-    <hr>
-    <p>Backend.max_conn reached</p>
-    <p>Varnish cache server</p>
-    <title>503 Backend.max_conn reached</title>
-  </body>
-  </head>
-  <body>
-  <head>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-</html>
-<?xml version="1.0" encoding="utf-8"?>
-<html>
 104.28.100.10/31
 104.28.100.106/31
 104.28.100.108/30
