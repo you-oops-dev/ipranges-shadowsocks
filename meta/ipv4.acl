@@ -503,6 +503,7 @@
 (?:^|\.)auth\.meta\.com$
 (?:^|\.)autodiscover\.fb\.com$
 (?:^|\.)autodiscover\.whatsapp\.com$
+(?:^|\.)azuregateway-5f190050-6309-4bd1-99fb-c6a4ba5d4bf2-c7acb00c0387\.vpn\.azure\.com$
 (?:^|\.)b\.whatsapp\.com$
 (?:^|\.)b00c3ccb-5138-43f7-b397-98b086ecdad1\.filesusr\.com$
 (?:^|\.)b00c87331126074efea5b7f06213c560\.fp\.measure\.office\.com$
@@ -959,6 +960,7 @@
 (?:^|\.)hairshop\.whatsapp\.com$
 (?:^|\.)happs\.fbsbx\.com$
 (?:^|\.)hardquestions\.fb\.com$
+(?:^|\.)hatch-api\.meta\.ai$
 (?:^|\.)hbx5\.devices\.resinstaging\.io$
 (?:^|\.)headless\.apps\.fbsbx\.com$
 (?:^|\.)heay\.apps\.fbsbx\.com$

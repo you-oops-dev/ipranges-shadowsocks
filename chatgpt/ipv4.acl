@@ -12,6 +12,7 @@
 (?:^|\.)cdnjs\.cloudflare\.com$
 (?:^|\.)chat\.com$
 (?:^|\.)chat\.com\.br$
+(?:^|\.)chat\.openai$
 (?:^|\.)chat\.openai\.home\.setia\.ru$
 (?:^|\.)chatgpt-async-webps-prod-centralus-0\.chatgpt\.com$
 (?:^|\.)chatgpt-async-webps-prod-centralus-1\.chatgpt\.com$
